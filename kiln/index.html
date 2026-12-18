@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Kiln | Render cost and time study</title><meta name="description" content="Estimate the cost and duration of an animation using the frame count, seconds per frame and parallel workers. A fictional rendering service and a real animation study."><meta name="theme-color" content="#272023"><link rel="icon" href="mark.svg" type="image/svg+xml"><link rel="stylesheet" href="study.css"><script defer src="study.js"></script></head>
+<body id="top"><a class="skip" href="#main">Skip to content</a>
+		<div data-elementor-type="wp-page" data-elementor-id="8" class="elementor elementor-8">
+				<header class="elementor-element elementor-element-e53e35c7 e-con-full mast-shell e-flex e-con e-parent" data-id="e53e35c7" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-3825cb34 mast-unit elementor-widget elementor-widget-shortcode" data-id="3825cb34" data-element_type="widget" data-e-type="widget" data-widget_type="shortcode.default">
+							<div class="elementor-shortcode"><div class="topbar wrap"><a class="brand" href="index.html"><svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.25"><ellipse cx="20" cy="20" rx="7.1" ry="17.3" transform="rotate(0 20 20)"/><ellipse cx="20" cy="20" rx="7.1" ry="17.3" transform="rotate(30 20 20)"/><ellipse cx="20" cy="20" rx="7.1" ry="17.3" transform="rotate(60 20 20)"/><ellipse cx="20" cy="20" rx="7.1" ry="17.3" transform="rotate(90 20 20)"/><ellipse cx="20" cy="20" rx="7.1" ry="17.3" transform="rotate(120 20 20)"/><ellipse cx="20" cy="20" rx="7.1" ry="17.3" transform="rotate(150 20 20)"/></g></svg><span>Kiln</span></a>
+    <nav aria-label="Primary" id="nav" class="links"><a href="#reel">Render test</a><a href="#calculator">Estimator</a><a href="#faq">FAQ</a></nav>
+    <div class="bar-tools"><a class="bar-action" href="#calculator">Price a shot <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path stroke="currentColor" stroke-width="1.8" fill="none" d="M5 19 18 6M6 6h12v12"/></svg></a><button class="toggle" type="button" aria-expanded="false" aria-controls="nav"><span class="sr">Menu</span><i></i><i></i></button></div></div>
+</div>
+						</div>
+				</header>
+		<main class="elementor-element elementor-element-f40d0038 e-con-full body-shell e-flex e-con e-parent" data-id="f40d0038" data-element_type="container" data-e-type="container" id="main">
+		<section class="elementor-element elementor-element-4cbee019 e-con-full k-hero wrap e-flex e-con e-parent" data-id="4cbee019" data-element_type="container" data-e-type="container">
+		<div class="elementor-element elementor-element-83c66112 e-con-full k-pitch e-flex e-con e-parent" data-id="83c66112" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-c5d5916d eyebrow elementor-widget elementor-widget-text-editor" data-id="c5d5916d" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+									<p>Cloud rendering for animation</p>								</div>
+				<div class="elementor-element elementor-element-7e045430 h1 elementor-widget elementor-widget-heading" data-id="7e045430" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h1 class="elementor-heading-title elementor-size-default">What will the <em>last frame</em> cost?</h1>				</div>
+				<div class="elementor-element elementor-element-88ae384a dek elementor-widget elementor-widget-text-editor" data-id="88ae384a" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+									<p>Time one frame. See what the whole shot would cost and how soon it could be ready.</p>								</div>
+		<div class="elementor-element elementor-element-cc9fc697 e-con-full pair e-flex e-con e-parent" data-id="cc9fc697" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-6f7aaa18 jump elementor-widget elementor-widget-button" data-id="6f7aaa18" data-element_type="widget" data-e-type="widget" data-widget_type="button.default">
+										<a class="elementor-button elementor-button-link elementor-size-md" href="#calculator">
+						<span class="elementor-button-content-wrapper">
+									<span class="elementor-button-text">Estimate a shot</span>
+					</span>
+					</a>
+								</div>
+				<div class="elementor-element elementor-element-409844f0 inline-link elementor-widget elementor-widget-shortcode" data-id="409844f0" data-element_type="widget" data-e-type="widget" data-widget_type="shortcode.default">
+							<div class="elementor-shortcode"><a href="#reel" class="watch"><svg viewBox="0 0 24 24" width="23" height="23" aria-hidden="true"><circle cx="12" cy="12" r="10.5" stroke="currentColor" fill="none"/><path d="M10 7.8 16.5 12 10 16.2Z" fill="currentColor"/></svg> View test render</a>
+</div>
+						</div>
+				</div>
+				<div class="elementor-element elementor-element-1640835e caption elementor-widget elementor-widget-text-editor" data-id="1640835e" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+									<p>Interactive study · Example rate $3 per GPU hour</p>								</div>
+				</div>
+				<div class="elementor-element elementor-element-f5d8ef81 k-art elementor-widget elementor-widget-shortcode" data-id="f5d8ef81" data-element_type="widget" data-e-type="widget" data-widget_type="shortcode.default">
+							<div class="elementor-shortcode"><figure class="sculpt"><img src="object.webp" width="1440" height="1483" fetchpriority="high" alt="A copper trefoil made of 228 precisely spaced metal plates"><figcaption><span class="sample-id">01</span> Copper study <span class="dot"></span> Blender Cycles</figcaption></figure>
+</div>
+						</div>
+				</section>
+		<section class="elementor-element elementor-element-b6f72e7 e-con-full reel wrap e-flex e-con e-parent" data-id="b6f72e7" data-element_type="container" data-e-type="container" id="reel">
+				<div class="elementor-element elementor-element-5e2bf2f2 player elementor-widget elementor-widget-shortcode" data-id="5e2bf2f2" data-element_type="widget" data-e-type="widget" data-widget_type="shortcode.default">
+							<div class="elementor-shortcode"><figure class="movie"><video poster="frame.webp" width="1024" height="768" controls playsinline muted loop preload="none" aria-label="A six-second silent orbit around a stack of copper plates"><source type="video/mp4" src="orbit.mp4"></video><figcaption><span>01 / Copper study</span><span>144 frames &nbsp; · &nbsp; 24 fps</span></figcaption></figure>
+</div>
+						</div>
+		<div class="elementor-element elementor-element-bec7dfda e-con-full rolltext e-flex e-con e-parent" data-id="bec7dfda" data-element_type="container" data-e-type="container">
+		<div class="elementor-element elementor-element-1ff99c27 e-con-full block-header e-flex e-con e-parent" data-id="1ff99c27" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-f64a2dfc eyebrow elementor-widget elementor-widget-text-editor" data-id="f64a2dfc" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+									<p>A test sequence</p>								</div>
+				<div class="elementor-element elementor-element-21edbfe1 headline elementor-widget elementor-widget-heading" data-id="21edbfe1" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h2 class="elementor-heading-title elementor-size-default">Six seconds in copper.</h2>				</div>
+				</div>
+				<div class="elementor-element elementor-element-cda946c1 paragraph elementor-widget elementor-widget-text-editor" data-id="cda946c1" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+									<p>One camera circles 228 metal fins. Play the finished shot, then try the same frame count in the estimator. The run time you enter is yours to set.</p>								</div>
+				<div class="elementor-element elementor-element-dd898689 unit elementor-widget elementor-widget-shortcode" data-id="dd898689" data-element_type="widget" data-e-type="widget" data-widget_type="shortcode.default">
+							<div class="elementor-shortcode"><dl class="data"><div><dt>Sequence</dt><dd>001–144</dd></div><div><dt>Resolution</dt><dd>1024 × 768</dd></div><div><dt>Samples</dt><dd>22 per pixel</dd></div></dl>
+</div>
+						</div>
+				<div class="elementor-element elementor-element-8e6ed867 jump use-frames elementor-widget elementor-widget-button" data-id="8e6ed867" data-element_type="widget" data-e-type="widget" data-widget_type="button.default">
+										<a class="elementor-button elementor-button-link elementor-size-md" href="#calculator">
+						<span class="elementor-button-content-wrapper">
+									<span class="elementor-button-text">Use 144 frames</span>
+					</span>
+					</a>
+								</div>
+				</div>
+				</section>
+		<section class="elementor-element elementor-element-fec83bbe e-con-full calc-shell e-flex e-con e-parent" data-id="fec83bbe" data-element_type="container" data-e-type="container" id="calculator">
+		<div class="elementor-element elementor-element-31483c7d e-con-full calc-body wrap e-flex e-con e-parent" data-id="31483c7d" data-element_type="container" data-e-type="container">
+		<div class="elementor-element elementor-element-fc54f602 e-con-full calc-intro e-flex e-con e-parent" data-id="fc54f602" data-element_type="container" data-e-type="container">
+		<div class="elementor-element elementor-element-79c47005 e-con-full block-header e-flex e-con e-parent" data-id="79c47005" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-f0b068a3 eyebrow elementor-widget elementor-widget-text-editor" data-id="f0b068a3" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+									<p>Render estimator</p>								</div>
+				<div class="elementor-element elementor-element-1d5d30a7 headline elementor-widget elementor-widget-heading" data-id="1d5d30a7" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h2 class="elementor-heading-title elementor-size-default">Plan the shot.</h2>				</div>
+				</div>
+				<div class="elementor-element elementor-element-9a5f26ba paragraph elementor-widget elementor-widget-text-editor" data-id="9a5f26ba" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+									<p>Set your frame count and average render time. Add workers to see how the last batch affects the finish time.</p>								</div>
+				<div class="elementor-element elementor-element-1e9aa7a9 caption elementor-widget elementor-widget-text-editor" data-id="1e9aa7a9" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+									<p>The example assumes identical workers at $3.00 per GPU hour. It excludes upload time, queues, startup, retries and storage.</p>								</div>
+				</div>
+				<div class="elementor-element elementor-element-2a2afa82 console elementor-widget elementor-widget-shortcode" data-id="2a2afa82" data-element_type="widget" data-e-type="widget" data-widget_type="shortcode.default">
+							<div class="elementor-shortcode"><form class="cal" id="calc" novalidate>
+      <fieldset><legend>Shot length</legend>
+      <div class="quick" role="group" aria-label="Preset number of frames">
+        <button data-preset="24" aria-pressed="false" type="button">24 frames</button>
+        <button data-preset="144" aria-pressed="true" type="button">144 frames</button>
+        <button data-preset="240" aria-pressed="false" type="button">240 frames</button>
+      </div></fieldset>
+      <div class="numrow"><label for="frames">Frames<input type="number" min="1" max="100000" step="1" id="frames" required value="144" inputmode="numeric" aria-describedby="calc-msg"></label>
+      <label for="seconds">Seconds per frame<input type="number" min="0.1" max="86400" step="0.1" id="seconds" required value="90" inputmode="decimal" aria-describedby="calc-msg"></label></div>
+      <label for="nodes">Parallel GPU workers <output id="nodecount" for="nodes">4</output></label>
+      <input id="nodes" aria-label="Parallel GPU workers" type="range" min="1" max="24" value="4" step="1">
+      <div class="rail-labels"><span>1 worker</span><span>24 workers</span></div>
+      <p class="invalid" id="calc-msg" role="status"></p>
+      <div class="quote" aria-live="polite"><div><span>Estimated cost</span><strong id="estimate">$10.80</strong></div><div><span>Render time</span><strong id="duration">54m</strong></div></div>
+      <p id="maths">144 frames × 90 s = 3.60 GPU hours at $3.00 per hour.</p>
+      <div class="act-row"><button type="button" id="brief">Save breakdown</button><button type="reset" id="reset">Reset</button></div>
+      <p class="feedback" role="status"></p></form>
+</div>
+						</div>
+				</div>
+				</section>
+		<section class="elementor-element elementor-element-7094dd57 e-con-full faq wrap e-flex e-con e-parent" data-id="7094dd57" data-element_type="container" data-e-type="container" id="faq">
+		<div class="elementor-element elementor-element-af7b4c33 e-con-full block-header e-flex e-con e-parent" data-id="af7b4c33" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-5754932 eyebrow elementor-widget elementor-widget-text-editor" data-id="5754932" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+									<p>Method</p>								</div>
+				<div class="elementor-element elementor-element-67ad08a1 headline elementor-widget elementor-widget-heading" data-id="67ad08a1" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h2 class="elementor-heading-title elementor-size-default">Behind the numbers.</h2>				</div>
+				</div>
+				<div class="elementor-element elementor-element-25c22ba4 unit elementor-widget elementor-widget-shortcode" data-id="25c22ba4" data-element_type="widget" data-e-type="widget" data-widget_type="shortcode.default">
+							<div class="elementor-shortcode"><div class="qa"><details><summary>Why doesn’t adding workers change the price?</summary><p>The estimate charges only for the time each frame spends rendering. With more workers the frames finish sooner, but the total GPU time stays the same. Actual services may also charge for idle time or round up each job.</p></details><details><summary>How do I time a frame?</summary><p>Render a few frames with the final settings. Include a quiet frame and a demanding one. Enter their average here for a starting estimate, then try the slowest frame to see how much the budget could move.</p></details><details><summary>What if the frames don’t divide evenly?</summary><p>A worker takes one whole frame at a time. Five frames on four workers take two rounds, even though three workers sit out the last round.</p></details><details><summary>Can I submit a real scene?</summary><p>No. Kiln is an independent design and engineering exercise. All calculations stay on this device. No upload, account, or payment is needed.</p></details></div>
+</div>
+						</div>
+				</section>
+				</main>
+		<footer class="elementor-element elementor-element-407db82d e-con-full foot-shell e-flex e-con e-parent" data-id="407db82d" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-ea445277 foot-unit elementor-widget elementor-widget-shortcode" data-id="ea445277" data-element_type="widget" data-e-type="widget" data-widget_type="shortcode.default">
+							<div class="elementor-shortcode"><div class="credits wrap"><a class="brand" href="index.html"><svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.25"><ellipse cx="20" cy="20" rx="7.1" ry="17.3" transform="rotate(0 20 20)"/><ellipse cx="20" cy="20" rx="7.1" ry="17.3" transform="rotate(30 20 20)"/><ellipse cx="20" cy="20" rx="7.1" ry="17.3" transform="rotate(60 20 20)"/><ellipse cx="20" cy="20" rx="7.1" ry="17.3" transform="rotate(90 20 20)"/><ellipse cx="20" cy="20" rx="7.1" ry="17.3" transform="rotate(120 20 20)"/><ellipse cx="20" cy="20" rx="7.1" ry="17.3" transform="rotate(150 20 20)"/></g></svg><span>Kiln</span></a><p>A website study by <a href="https://github.com/Muguett-DBY">Yiping Su</a>. Fictional service and rates.<br>Built with WordPress and Elementor. No accounts or payments.</p><a class="back" href="#top">Back to top ↑</a></div>
+</div>
+						</div>
+				</footer>
+				</div>
+		
+</body></html>
